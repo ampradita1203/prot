@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CV — Nama Lengkap</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#9aa4b2; --accent:#06b6d4; --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.02);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#071023 0%, #06111b 100%);color:#e6eef6}
+    .container{max-width:980px;margin:36px auto;padding:28px}
+
+    .card{background:linear-gradient(180deg,var(--card),#061026);border-radius:16px;padding:22px;box-shadow:0 8px 30px rgba(2,6,23,0.6);backdrop-filter: blur(6px);}
+
+    .top{display:flex;gap:18px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:14px;overflow:hidden;border:3px solid rgba(255,255,255,0.06);flex:0 0 120px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:grid;place-items:center;font-weight:700;font-size:22px}
+    .name{flex:1}
+    h1{margin:0;font-size:24px}
+    p.role{margin:6px 0 0;color:var(--muted)}
+
+    .actions{display:flex;gap:10px;margin-top:12px}
+    .btn{background:var(--accent);color:#04121a;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(6,182,212,0.12)}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}}
+
+    .section{margin-bottom:14px}
+    .section h2{margin:0 0 12px;font-size:16px}
+    .about{color:var(--muted);line-height:1.6}
+
+    .card-small{background:var(--glass);padding:14px;border-radius:12px}
+    .left .card-small{margin-bottom:12px}
+
+    .meta{display:flex;gap:10px;flex-wrap:wrap}
+    .meta .tag{background:var(--glass-2);padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:600}
+
+    .skill{margin-bottom:10px}
+    .skill .label{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+    .bar{height:10px;background:rgba(255,255,255,0.06);border-radius:999px;overflow:hidden}
+    .bar > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#7c3aed);border-radius:999px;transform-origin:left;transition:width 900ms cubic-bezier(.2,.9,.3,1)}
+
+    .timeline{display:flex;flex-direction:column;gap:12px}
+    .item{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:10px}
+    .item small{color:var(--muted)}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* small animations */
+    .fade-in{opacity:0;transform:translateY(12px);animation:fadeIn .6s ease forwards}
+    .fade-in.delay{animation-delay:.12s}
+    .fade-in.delay2{animation-delay:.22s}
+    @keyframes fadeIn{to{opacity:1;transform:none}}
+
+    /* print styles */
+    @media print{body{background:white;color:black} .card{box-shadow:none;background:white} .btn, .actions{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="top">
+        <div class="avatar">AB</div>
+        <div class="name">
+          <h1 class="fade-in">Nama Lengkap</h1>
+          <p class="role fade-in delay">Posisi / Profesional — Contoh: UI/UX Designer & Frontend Dev</p>
+          <div class="actions fade-in delay2">
+            <a class="btn" href="#contact" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hubungi Saya</a>
+            <a class="btn ghost" href="#" onclick="window.print();return false">Cetak / Unduh PDF</a>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+          <div class="meta card-small">
+            <div style="font-weight:700">Info Singkat</div>
+            <div style="font-size:13px;color:var(--muted);margin-top:8px">Lokasi • Email • No. Telp</div>
+          </div>
+          <div class="card-small" style="text-align:center">
+            <div style="font-weight:700">Tersedia Untuk</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Pekerjaan penuh waktu / freelance</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="left">
+          <div class="section">
+            <h2>Tentang Saya</h2>
+            <p class="about">Saya adalah [profesi] dengan pengalaman dalam [bidang]. Saya tertarik pada desain yang berfokus pada pengguna, performa, dan solusi visual yang sederhana tapi bermakna. Ganti paragraf ini dengan ringkasan pengalaman, pencapaian, dan goal karier Anda.</p>
+          </div>
+
+          <div class="section">
+            <h2>Pengalaman Kerja</h2>
+            <div class="timeline">
+              <div class="item">
+                <div style="display:flex;justify-content:space-between;align-items:center">
+                  <div>
